@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pagefacet/pagefacet-mcp",
+  "title": "PageFacet",
+  "description": "Website Screenshot, Clean Markdown, ComputedDesign Tokens & Site Diagnostics MCP ($3/1K PAYG, $0 failures & 24h cache).",
+  "version": "0.1.0",
+  "websiteUrl": "https://pagefacet.dev/docs",
+  "repository": {
+    "url": "https://github.com/pagefacet/pagefacet-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.pagefacet.dev/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer pgf_... API key from https://pagefacet.dev (X-API-Key is also accepted).",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "name": "pagefacet-mcp",
+  "version": "0.1.0",
+  "description": "Official MCP stdio server, CLI, and Agent Skills for PageFacet — Website Screenshot, Clean Markdown, ComputedDesign Tokens & Site Diagnostics API.",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "pagefacet",
+    "screenshot-api",
+    "url-to-markdown",
+    "design-tokens",
+    "web-rendering",
+    "site-check",
+    "x402",
+    "claude",
+    "cursor",
+    "agent-skills"
+  ],
+  "homepage": "https://pagefacet.dev/docs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pagefacet/pagefacet-mcp.git"
+  },
+  "bugs": "https://github.com/pagefacet/pagefacet-mcp/issues",
+  "license": "MIT",
+  "mcpName": "io.github.pagefacet/pagefacet-mcp",
+  "publishConfig": {
+    "access": "public"
+  },
+  "author": "PageFacet <support@pagefacet.dev> (https://pagefacet.dev)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "pagefacet-mcp": "dist/bin/pagefacet-mcp.js",
+    "pagefacet": "dist/bin/pagefacet.js"
+  },
+  "files": [
+    "dist",
+    "skills",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test tests/mcp.test.mjs",
+    "prepare": "npm run build",
+    "prepublishOnly": "npm run typecheck && npm run test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.8.2"
+  }
+}

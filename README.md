@@ -1,5 +1,7 @@
 # PageFacet MCP Server, CLI & Agent Skills
 
+[![PageFacet MCP Server](https://glama.ai/mcp/servers/pagefacet/pagefacet-mcp/badges/score.svg)](https://glama.ai/mcp/servers/pagefacet/pagefacet-mcp)
+
 Official zero-dependency TypeScript/Node **stdio MCP server**, **CLI (`pagefacet`)**, and **Agent Skills** for [PageFacet](https://pagefacet.dev) — Website Screenshot, Clean Markdown, ComputedDesign Tokens & Site Diagnostics API.
 
 - Hosted Streamable HTTP MCP: `https://mcp.pagefacet.dev/mcp`
@@ -102,6 +104,12 @@ npx skills add pagefacet/pagefacet-mcp
 Included skills:
 - [`skills/url-to-markdown-and-screenshot/SKILL.md`](skills/url-to-markdown-and-screenshot/SKILL.md)
 - [`skills/website-design-tokens-audit/SKILL.md`](skills/website-design-tokens-audit/SKILL.md)
+
+## Glama Listing
+
+View the indexed server on [Glama](https://glama.ai/mcp/servers/pagefacet/pagefacet-mcp) to browse the five read-only tool schemas, review the current quality score, and test the server online with [MCP Inspector](https://glama.ai/mcp/inspector).
+
+[![PageFacet MCP Server card](https://glama.ai/mcp/servers/pagefacet/pagefacet-mcp/badges/card.svg)](https://glama.ai/mcp/servers/pagefacet/pagefacet-mcp)
 
 ## Development & Testing
 

@@ -1,6 +1,8 @@
 # PageFacet MCP Server, CLI & Agent Skills
 
 [![PageFacet MCP Server](https://glama.ai/mcp/servers/pagefacet/pagefacet-mcp/badges/score.svg)](https://glama.ai/mcp/servers/pagefacet/pagefacet-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pagefacet-pagefacet-mcp-6a08d2f6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pagefacet-pagefacet-mcp-6a08d2f6)
+
 
 Official zero-dependency TypeScript/Node **stdio MCP server**, **CLI (`pagefacet`)**, and **Agent Skills** for [PageFacet](https://pagefacet.dev) — Website Screenshot, Clean Markdown, ComputedDesign Tokens & Site Diagnostics API.
 
